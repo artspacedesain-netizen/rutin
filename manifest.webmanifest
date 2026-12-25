@@ -1,0 +1,2 @@
+{ "name": "Rutin", "short_name": "Rutin", "lang": "id", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#E9EFFA", "theme_color": "#1446C0",
+  "icons": [{ "src": "ikon-180.png", "sizes": "180x180", "type": "image/png" }, { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png" }] }
